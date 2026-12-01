@@ -1,0 +1,140 @@
+{
+  "code": "DEMO-1106",
+  "name": "十一月采集样机（演示）",
+  "datum": "本次样机图纸机械基准，左、右相机光心均值见原项目",
+  "photo": "",
+  "library": "/home/abo/analysis/标定软件测试/工厂新版演示/内参库",
+  "pairs": [
+    [
+      "front_camera",
+      "right_camera"
+    ],
+    [
+      "front_camera",
+      "left_camera"
+    ],
+    [
+      "rear_camera",
+      "left_camera"
+    ],
+    [
+      "rear_camera",
+      "right_camera"
+    ]
+  ],
+  "boards": {
+    "checkerboard": {
+      "cols": 11,
+      "rows": 8,
+      "square_size_m": 0.04
+    },
+    "target": {
+      "marker_size": 0.16,
+      "delta_width_qr_center": 0.55,
+      "delta_height_qr_center": 0.35,
+      "delta_width_circles": 0.5,
+      "delta_height_circles": 0.4,
+      "circle_radius": 0.12,
+      "marker_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "aruco_dictionary": "DICT_6X6_250"
+    }
+  },
+  "mounts": {
+    "front_camera": {
+      "topic": "/cam3/image/compressed",
+      "frame": "cam3",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rear_camera": {
+      "topic": "/cam1/image/compressed",
+      "frame": "cam1",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "left_camera": {
+      "topic": "/cam2/image/compressed",
+      "frame": "cam2",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_camera": {
+      "topic": "/cam0/image/compressed",
+      "frame": "cam0",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "front_lidar": {
+      "topic": "/front_up/rslidar_points",
+      "frame": "front_up_rslidar_points_frame",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rear_lidar": {
+      "topic": "/back_down/rslidar_points",
+      "frame": "back_down_rslidar_points_frame",
+      "xyz_mm": null,
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "imu": {
+      "topic": "/imu/data_upper",
+      "frame": "imu_link",
+      "xyz_mm": [
+        -144,
+        0,
+        8.8
+      ],
+      "input_coordinates": "native",
+      "native_origin_mm": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "anchors": [
+    "left_camera",
+    "right_camera"
+  ],
+  "anchor_mean_mm": [
+    -247.8,
+    0,
+    44.5
+  ],
+  "version": 1
+}

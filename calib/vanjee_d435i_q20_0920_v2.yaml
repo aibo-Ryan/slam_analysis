@@ -1,0 +1,20 @@
+# q20 (0920) Vanjee WLR-723 -> RealSense D435i colour —— v2 外参
+# 用户提供 (2026-09-21): Rcl + Pcl = [0.023520, 0.079647, 0.022931]
+# 对应 FRD scene 帧 (x 前, y 右, z 下), 即 prepare_q20_scenes.py 改写的
+#   calib_data/q20_0920/{front,leftB,right}.bag 里的点云。
+# 内参同前: fx 909.517944 fy 909.191406 cx 631.248230 cy 361.985321, D=0 (rectified 针孔)。
+# 对原始 /vanjee_points723 流 (光学帧) 测试用 vanjee_d435i_q20_0920_v2_raw.yaml。
+name: q20_0920 v2 vanjee -> d435i (FRD scene)
+lidar_topic: /vanjee_points723
+image_topic: /camera/color/image_raw
+image_size: [1280, 720]
+camera_model: pinhole
+K: [909.5179443359, 0.0, 631.2482299805,
+    0.0, 909.19140625, 361.9853210449,
+    0.0, 0.0, 1.0]
+D: [0.0, 0.0, 0.0, 0.0]                   # rectified 流, 无畸变
+# T_cam_lidar: p_cam = R * p_lidar + t   (R/P 为用户给的 Rcl/Pcl)
+R: [0.000822, 0.999891, 0.014710,
+    0.023208, -0.014725, 0.999622,
+    0.999730, -0.000480, -0.023217]
+t: [0.023520, 0.079647, 0.022931]

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "qt_platform": "xcb",
+  "actual_desktop_window": true,
+  "sensor_rows": 7,
+  "verified_bundle_enabled": true
+}

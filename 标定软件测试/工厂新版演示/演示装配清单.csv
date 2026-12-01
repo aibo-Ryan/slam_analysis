@@ -1,0 +1,5 @@
+﻿机身编号,型号,安装位,相机品牌,相机序列号
+DEMO-001,DEMO-1106,前相机,演示,DEMO-front_camera
+DEMO-001,DEMO-1106,后相机,演示,DEMO-rear_camera
+DEMO-001,DEMO-1106,左相机,演示,DEMO-left_camera
+DEMO-001,DEMO-1106,右相机,演示,DEMO-right_camera

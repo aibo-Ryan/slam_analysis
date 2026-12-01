@@ -1,0 +1,15 @@
+# 解法: stereo;数据来自 FAST-Calib 逐场景提取的标定板圆心
+name: front_up → s36/right
+lidar_topic: /front_up/rslidar_points
+image_topic: /s36/right/image/compressed
+image_size: [1920, 1536]
+camera_model: fisheye
+K: [1015.5885194845, 0.0, 959.9439465988,
+    0.0, 1015.5955902468, 769.6823289783,
+    0.0, 0.0, 1.0]
+D: [-0.0619765350, -0.0097280391, 0.0050736384, -0.0038894948]   # fisheye: k1 k2 k3 k4
+# T_cam_lidar:  p_cam = R * p_lidar + t
+R: [ 0.006173,  0.999980,  0.001689,
+     0.001451, -0.001698,  0.999998,
+     0.999980, -0.006171, -0.001461]
+t: [-0.046974,  0.117884, -0.436192]

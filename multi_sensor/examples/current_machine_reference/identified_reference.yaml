@@ -1,0 +1,645 @@
+status: mechanically assisted IMU extrinsics; internal validation passed
+transform_convention: p_target = T_target_source @ p_source; homogeneous column vectors;
+  meters
+base_frame: base_link
+base_axes: x forward, y left, z up at reference standing pose
+base_origin_status: 'fixed virtual origin: move backward 414 mm and upward 67.5 mm
+  along nominal installation axes, then preserve that origin while leveling the base
+  axes'
+reference_bag: front-lidar-camera-2026-10-22-02-27-11.bag
+native_cloud_identity: topics distinguish the two physical LiDARs; both source header.frame_id
+  are rslidar
+imu_included: true
+sensors:
+  front_lidar:
+    frame_id: front_lidar
+    topic: /front_up/rslidar_points
+    T_base_sensor:
+    - - -0.0002603105085620334
+      - -0.010596425704234618
+      - 0.9999438224224068
+      - 0.41326148374784055
+    - - -0.9996983953046936
+      - 0.024558469521134645
+      - 1.0842021724855044e-19
+      - 0.0016576966926765886
+    - - -0.02455708988580755
+      - -0.9996422346705216
+      - -0.010599622600179307
+      - -0.07186409459673444
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - -0.0002603105085620333
+      - -0.9996983953046936
+      - -0.02455708988580755
+      - -0.0
+    - - -0.010596425704234615
+      - 0.024558469521134645
+      - -0.9996422346705215
+      - -0.0675
+    - - 0.9999438224224068
+      - 5.4207063231691643e-20
+      - -0.010599622600179307
+      - -0.414
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - 0.41326148374784055
+    - 0.0016576966926765886
+    - -0.07186409459673444
+    quaternion_xyzw:
+    - -0.49643248346841756
+    - 0.5087775551824875
+    - -0.4911980808154813
+    - 0.503412985632173
+    rpy_xyz_deg:
+    - -90.6075082257541
+    - 1.4071590631210609
+    - -90.01491919286505
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+  left:
+    frame_id: s36_left_optical
+    topic: /s36/left/image/compressed
+    T_base_sensor:
+    - - 0.0038273864259726334
+      - -0.00970736803393458
+      - 0.9999455575775111
+      - 0.4382339643075931
+    - - -0.9995567242508074
+      - 0.02948635682190153
+      - 0.004112148631370453
+      - 0.0339981436758748
+    - - -0.02952466965338073
+      - -0.999518044743178
+      - -0.009590209311245117
+      - -0.01845989310957271
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - 0.003827386425972635
+      - -0.9995567242508077
+      - -0.029524669653380735
+      - 0.03176076015097782
+    - - -0.009707368033934577
+      - 0.029486356821901528
+      - -0.9995180447431776
+      - -0.015199379286253334
+    - - 0.9999455575775116
+      - 0.0041121486313704545
+      - -0.00959020931124512
+      - -0.43852694544772935
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - 0.4382339643075931
+    - 0.0339981436758748
+    - -0.01845989310957271
+    quaternion_xyzw:
+    - -0.49596654093681464
+    - 0.5087359776217851
+    - -0.48915642882437954
+    - 0.5058961192618077
+    rpy_xyz_deg:
+    - -90.5497266009214
+    - 1.6918848277861007
+    - -89.78061073302484
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: fisheye
+    K:
+    - - 1021.3507161108
+      - 0.0
+      - 962.1020959842
+    - - 0.0
+      - 1021.4026304118
+      - 770.2564709139
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - -0.061080605
+    - -0.00450661
+    - -0.0102458299
+    - 0.0062225158
+    image_size:
+    - 1920
+    - 1536
+  right:
+    frame_id: s36_right_optical
+    topic: /s36/right/image/compressed
+    T_base_sensor:
+    - - -0.0012605323881965803
+      - -0.009847671538751735
+      - 0.9999507159972252
+      - 0.4382252579138617
+    - - -0.9995708162893432
+      - 0.029278644040904758
+      - -0.0009717128085108644
+      - -0.02516804134512739
+    - - -0.029267631963562593
+      - -0.9995227783139268
+      - -0.009880351757635516
+      - -0.020052031670603765
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - -0.0012605323881967456
+      - -0.9995708162893431
+      - -0.02926763196356238
+      - -0.025191717983883553
+    - - -0.0098476715387518
+      - 0.029278644040904956
+      - -0.9995227783139264
+      - -0.014990077882569453
+    - - 0.9999507159972251
+      - -0.000971712808510699
+      - -0.00988035175763544
+      - -0.4384262376535356
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - 0.4382252579138617
+    - -0.02516804134512739
+    - -0.020052031670603765
+    quaternion_xyzw:
+    - -0.4948083405038091
+    - 0.5100047862978191
+    - -0.49043387336868793
+    - 0.5045140632071303
+    rpy_xyz_deg:
+    - -90.56635429462611
+    - 1.6771512856922088
+    - -90.07225415780513
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: fisheye
+    K:
+    - - 1015.5885194845
+      - 0.0
+      - 959.9439465988
+    - - 0.0
+      - 1015.5955902468
+      - 769.6823289783
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - -0.061976535
+    - -0.0097280391
+    - 0.0050736384
+    - -0.0038894948
+    image_size:
+    - 1920
+    - 1536
+  cam0:
+    frame_id: surround_cam0_optical
+    topic: /cam0/image/compressed
+    T_base_sensor:
+    - - -0.9999660042518659
+      - 0.007662361717454225
+      - -0.0030460718095295077
+      - -0.14743077161503426
+    - - 0.003266632965091755
+      - 0.028939136610432594
+      - -0.9995758377838645
+      - -0.16245150534011116
+    - - -0.007570960944906153
+      - -0.9995518068540291
+      - -0.02896318292620985
+      - 0.04049853002649008
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - -0.9999660042518653
+      - 0.0032666329650917524
+      - -0.00757096094490615
+      - -0.1465884773639257
+    - - 0.0076623617174542205
+      - 0.028939136610432573
+      - -0.9995518068540284
+      - 0.04631125306891596
+    - - -0.0030460718095295064
+      - -0.9995758377838639
+      - -0.028963182926209835
+      - -0.16165871793346537
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - -0.14743077161503426
+    - -0.16245150534011116
+    - 0.04049853002649008
+    quaternion_xyzw:
+    - 0.00380926711821521
+    - 0.7172636063171803
+    - -0.6967897252247667
+    - 0.0015771360401965308
+    rpy_xyz_deg:
+    - -91.65974782436112
+    - 0.43378825315279185
+    - 179.81283002067602
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: rational_polynomial
+    K:
+    - - 1013.7780399746
+      - 0.0
+      - 957.5922310858
+    - - 0.0
+      - 1013.7928466453
+      - 768.4344370274
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - 8.4246686311
+    - 4.0035256992
+    - 6.21484e-05
+    - -1.12862e-05
+    - 0.1563523823
+    - 8.8183382979
+    - 7.2131511915
+    - 0.9937727879
+    image_size:
+    - 1920
+    - 1536
+  cam1:
+    frame_id: surround_cam1_optical
+    topic: /cam1/image/compressed
+    T_base_sensor:
+    - - -0.0021553625802871713
+      - -0.002635944521074946
+      - -0.9999942030875125
+      - -0.4587419547213617
+    - - 0.9998671509757374
+      - 0.016150872494590445
+      - -0.002197661785987194
+      - 0.0038802087878428925
+    - - 0.01615657178393994
+      - -0.9998660915913419
+      - 0.0026007833522034792
+      - 0.041194196839635766
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - -0.002155362580287171
+      - 0.9998671509757372
+      - 0.016156571783939942
+      - -0.005534005547427034
+    - - -0.002635944521074944
+      - 0.01615087249459043
+      - -0.9998660915913415
+      - 0.03991679349077119
+    - - -0.9999942030875125
+      - -0.002197661785987194
+      - 0.002600783352203481
+      - -0.45883790522916906
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - -0.4587419547213617
+    - 0.0038802087878428925
+    - 0.041194196839635766
+    quaternion_xyzw:
+    - -0.49474563706335983
+    - -0.5039110664895825
+    - 0.4971431568064425
+    - 0.5041319998935067
+    rpy_xyz_deg:
+    - -89.85096646971698
+    - -0.9257436528190821
+    - 90.12350939599054
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: rational_polynomial
+    K:
+    - - 1014.3397966367
+      - 0.0
+      - 960.2308926903
+    - - 0.0
+      - 1014.3266030078
+      - 768.3273700265
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - 0.2907887124
+    - -0.0987129402
+    - 3.70312e-05
+    - 1.50219e-05
+    - -0.0051093076
+    - 0.6839158426
+    - -0.0771368561
+    - -0.0311319556
+    image_size:
+    - 1920
+    - 1536
+  cam2:
+    frame_id: surround_cam2_optical
+    topic: /cam2/image/compressed
+    T_base_sensor:
+    - - 0.9999886592312283
+      - -0.004760914391411892
+      - -0.00012289462229842543
+      - -0.14524233294084665
+    - - 0.00014623221678236213
+      - 0.004901876400726321
+      - 0.9999879750396459
+      - 0.1682599675361836
+    - - -0.0047602547273562605
+      - -0.9999766523783992
+      - 0.004902517008744879
+      - 0.04614835585699471
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - 0.9999886592312281
+      - 0.00014623221678236226
+      - -0.004760254727356264
+      - 0.14543575868221234
+    - - -0.004760914391411889
+      - 0.004901876400726318
+      - -0.9999766523783992
+      - 0.044631002525451755
+    - - -0.0001228946222984252
+      - 0.9999879750396452
+      - 0.004902517008744878
+      - -0.1685020368179077
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - -0.14524233294084665
+    - 0.1682599675361836
+    - 0.04614835585699471
+    quaternion_xyzw:
+    - -0.7053694538718268
+    - 0.0016355550092576247
+    - 0.0017307062713201955
+    - 0.7088358506453908
+    rpy_xyz_deg:
+    - -89.71910215857869
+    - 0.2727435353538925
+    - 0.008378583810330367
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: rational_polynomial
+    K:
+    - - 1014.0546693492
+      - 0.0
+      - 959.638732726
+    - - 0.0
+      - 1014.0243070479
+      - 769.1901940822
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - 6.5458615381
+    - 2.8149810209
+    - 2.9158e-06
+    - -1.1468e-06
+    - 0.0962666189
+    - 6.9430204454
+    - 5.2829742689
+    - 0.6562723645
+    image_size:
+    - 1920
+    - 1536
+  cam3:
+    frame_id: surround_cam3_optical
+    topic: /cam3/image/compressed
+    T_base_sensor:
+    - - 0.0021676638509594854
+      - -0.008102545465915748
+      - 0.9999648243765388
+      - 0.4717179233709062
+    - - -0.9990187799288643
+      - 0.0442165954742398
+      - 0.0025238926503570068
+      - 0.002741594550287643
+    - - -0.04423549008287727
+      - -0.9989891097712928
+      - -0.007998748370055295
+      - 0.0352085706990565
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - 0.0021676638509594854
+      - -0.9990187799288646
+      - -0.04423549008287726
+      - 0.003273846932337592
+    - - -0.008102545465915746
+      - 0.0442165954742398
+      - -0.9989891097712927
+      - 0.03887387064298575
+    - - 0.9999648243765387
+      - 0.002523892650357007
+      - -0.007998748370055292
+      - -0.4714266253916984
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - 0.4717179233709062
+    - 0.002741594550287643
+    - 0.0352085706990565
+    quaternion_xyzw:
+    - -0.49141373015687473
+    - 0.5123591708931674
+    - -0.48621419978872105
+    - 0.509506013447129
+    rpy_xyz_deg:
+    - -90.45874847403641
+    - 2.5353341932664994
+    - -89.8756802197809
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+    camera_model: rational_polynomial
+    K:
+    - - 1017.1821383445
+      - 0.0
+      - 960.3723475966
+    - - 0.0
+      - 1017.1951575877
+      - 768.9637423991
+    - - 0.0
+      - 0.0
+      - 1.0
+    D:
+    - 0.440010846
+    - -0.0526006705
+    - 6.80405e-05
+    - 5.3869e-06
+    - -0.0044227993
+    - 0.8339196063
+    - 0.0254144831
+    - -0.0234695667
+    image_size:
+    - 1920
+    - 1536
+  rear_lidar:
+    frame_id: rear_lidar
+    topic: /back_down/rslidar_points
+    T_base_sensor:
+    - - -0.9998442466714901
+      - -0.014733996137312933
+      - 0.009715541968684384
+      - -0.3463255594499276
+    - - 0.014660038341556879
+      - -0.9998633467487628
+      - -0.007640098440951195
+      - -0.0135130613144783
+    - - 0.009826783489204545
+      - -0.007496478252418976
+      - 0.9999236156527496
+      - 0.03058559227030458
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - -0.9998442466714911
+      - 0.014660038341556894
+      - 0.0098267834892045
+      - -0.3463740740874428
+    - - -0.014733996137312935
+      - -0.9998633467487629
+      - -0.007496478252418959
+      - -0.018384689938611795
+    - - 0.009715541968684436
+      - -0.007640098440951214
+      - 0.9999236156527493
+      - -0.02732175662082107
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - -0.3463255594499276
+    - -0.0135130613144783
+    - 0.03058559227030458
+    quaternion_xyzw:
+    - 0.0048858065998070325
+    - -0.0037843186301607257
+    - 0.9999539000715236
+    - 0.0073488474010570265
+    rpy_xyz_deg:
+    - -0.4295413284771473
+    - -0.5630422821277533
+    - 179.15997102290262
+    source: direct front/rear target calibration and/or surround camera chain
+    validation_status: selected whole rig using independent target/wall evaluation;
+      surround relative chain inherited from chessboard calibration; no millimeter-accuracy
+      claim
+  imu:
+    frame_id: imu_link
+    topic: /imu/data
+    T_base_sensor:
+    - - 0.9998430507355853
+      - -0.013655826285497098
+      - 0.011286819933768965
+      - 0.11938396421269531
+    - - 0.013782182468704692
+      - 0.9998423593585224
+      - -0.011194100177365378
+      - 0.001412111997465242
+    - - -0.011132175984789584
+      - 0.011347900283395523
+      - 0.9998736419253192
+      - -0.05875138320557651
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    T_sensor_base:
+    - - 0.999843050735586
+      - 0.013782182468704555
+      - -0.011132175984789824
+      - -0.12003871970973894
+    - - -0.01365582628549727
+      - 0.9998423593585241
+      - 0.011347900283395388
+      - 0.0008851021234668968
+    - - 0.011286819933768736
+      - -0.01119410017736554
+      - 0.9998736419253195
+      - 0.05741230151002294
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    translation_m:
+    - 0.11938396421269531
+    - 0.001412111997465242
+    - -0.05875138320557651
+    quaternion_xyzw:
+    - 0.005635810761173386
+    - 0.00560505793052626
+    - 0.006859880305267296
+    - 0.9999448799833205
+    rpy_xyz_deg:
+    - 0.6502410416492392
+    - 0.6378398752754076
+    - 0.7897348279247707
+    source: GRIL-Calib official residuals with AIRY ground/timing input adaptation;
+      mechanical nominal translation
+    validation_status: passed internal cross-recording and independent-method checks;
+      no absolute accuracy ground truth
+    translation_source: 'mechanical: IMU top-surface midpoint 294 mm behind and 10
+      mm above front LiDAR base center; centerline aligned'
+    origin_approximation: enclosure top center approximates IMU measurement origin;
+      internal few-mm offset ignored per user
+    rotation_source: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/calibration_runs/20261023_gril_mechanical_v6/walk-8-2026-10-23-02-00-25/mechanical/GRIL_Calib_result.txt
+validation_report: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/calibration_runs/20261022_independent_validation/独立验证报告.html
+selected_source: 20261022_fastcalib_audit/config/calibration.json; all extrinsic values
+  retained
+independent_validation_limits: comparative validation, not traceable absolute metrology;
+  wall-normal agreement and right-camera error do not improve uniformly
+base_origin_in_front_lidar_native_m:
+- 0.0
+- -0.0675
+- -0.414
+robot_id: reference_dog_20261023
+reuse_policy: reference only; different robot_id must not import these extrinsics

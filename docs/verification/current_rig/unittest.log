@@ -1,0 +1,68 @@
+test_chain_composes_and_inverts_nontrivial_rotations (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_conflicting_loop_is_not_silently_selected (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_export_all_81_pairs_and_9_tf_matrices (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_export_opens_in_existing_tf_and_independent_camera_validator (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_fused_and_raw_superlio_extrinsics_follow_actual_input_coordinates (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_fused_point_time_backwards_is_reported (test_multi_sensor_calibration.MultiSensorTests) ... /usr/lib/python3/dist-packages/Cryptodome/Util/_raw_api.py:41: DeprecationWarning: the imp module is deprecated in favour of importlib; see the module's documentation for alternative uses
+  import imp
+ok
+test_incomplete_export_never_leaves_a_partial_delivery (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_new_robot_has_no_old_extrinsics_or_intrinsics (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_only_documented_heldout_validation_can_pass_release_checks (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_renaming_bag_cannot_leak_calibration_into_validation (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_ring_import_does_not_invent_a_base_anchor (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_robot_id_and_base_equivalence_are_explicit (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_scaling_reflection_and_millimeters_are_rejected (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_static_height_cannot_be_used_for_walking_without_applicability (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_tf_viewer_also_reads_compact_sensors_schema (test_multi_sensor_calibration.MultiSensorTests) ... ok
+test_cancel_and_io_failure_preserve_previous_output (test_ring_calibration.AtomicOutputTests) ... ok
+test_consensus_counts_frames_and_resolves_reversed_corners (test_ring_calibration.GeometryTests) ... ok
+test_intrinsics_without_image_dimensions_is_rejected (test_ring_calibration.GeometryTests) ... ok
+test_joint_optimization_recovers_mixed_model_ring_and_holdout_error (test_ring_calibration.GeometryTests) ... ok
+test_model_specific_pnp_recovers_known_pose (test_ring_calibration.GeometryTests) ... ok
+test_cache_key_changes_with_board_intrinsics_and_bag (test_ring_calibration.InputAndCacheTests) ... ok
+test_mismatched_image_dimensions_fail_before_corner_detection (test_ring_calibration.InputAndCacheTests) ... ok
+test_missing_capture_fails_without_overwriting_output (test_ring_calibration.InputAndCacheTests) ... ok
+test_wrong_board_detections_cannot_produce_a_calibration (test_ring_calibration.InputAndCacheTests) ... ok
+test_dropped_frames_are_not_paired_by_index (test_ring_calibration.TimestampTests) ... ok
+test_one_to_one_uses_nearest_candidate (test_ring_calibration.TimestampTests) ... ok
+test_partial_new_dataset_does_not_keep_previous_pair_bindings (test_ring_calibration.UiBindingTests) ... ok
+test_cancel_never_emits_success (test_ring_calibration.WorkerTests) ... ok
+test_compact_base_link_schema_is_equivalent (test_surround_validation.ValidationGeometryTests) ... ok
+test_organized_big_endian_cloud_row_padding (test_surround_validation.ValidationGeometryTests) ... ok
+test_pnp_with_both_camera_models_preserves_input_calibration (test_surround_validation.ValidationGeometryTests) ... ok
+test_reflection_and_inconsistent_inverse_are_rejected (test_surround_validation.ValidationGeometryTests) ... ok
+test_transform_direction_and_behind_camera_mask (test_surround_validation.ValidationGeometryTests) ... ok
+test_cancel_during_fingerprint_never_creates_a_successful_run (test_workflow.WorkflowBackendTests) ... ok
+test_content_and_board_changes_do_not_reuse_another_run (test_workflow.WorkflowBackendTests) ... ok
+test_delivery_yaml_and_camera_info_corruption_invalidates_verification (test_workflow.WorkflowBackendTests) ... ok
+test_export_is_independent_of_large_frontend_cache_and_preserves_old_on_failure (test_workflow.WorkflowBackendTests) ... ok
+test_generic_inventory_export_and_frame_equations (test_workflow.WorkflowBackendTests) ... ok
+test_mechanical_midpoint_uses_hardware_origins_not_input_frame_zero (test_workflow.WorkflowBackendTests) ... ok
+test_relative_paths_resolve_against_project_not_process_cwd (test_workflow.WorkflowBackendTests) ... ok
+test_unknown_options_fail_instead_of_silently_ignoring_user_input (test_workflow.WorkflowBackendTests) ... ok
+test_vendor_rational_intrinsics_not_truncated_to_five_coefficients (test_workflow.WorkflowBackendTests) ... ok
+test_disabled_missing_intrinsics_are_preserved_without_opening_file (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_midpoint_requires_two_different_lidars (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_missing_or_non_rigid_mounting_hint_fails_preflight (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_target_marker_ids_dictionary_and_dimensions_are_real_inputs (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_target_search_and_ground_roi_are_checked_before_extraction (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_valid_roi_or_camera_hint_supports_broad_target_search (test_workflow_schema.WorkflowSchemaTests) ... ok
+test_actual_run_can_be_cancelled_without_publishing_success (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+ok
+test_form_and_full_yaml_remain_one_project (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+ok
+test_incomplete_run_with_valid_config_is_not_a_successful_delivery (test_workflow_ui.WorkflowUiTests)
+A spatial artifact cannot substitute for pending verification/export. ... This plugin does not support propagateSizeHints()
+ok
+test_inventory_is_editable_and_new_project_has_no_old_rig (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+ok
+test_real_preflight_reads_tiny_rosbag_and_reports_bad_topic (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+QFileSystemWatcher::removePaths: list is empty
+QFileSystemWatcher::removePaths: list is empty
+ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 3.354s
+
+OK

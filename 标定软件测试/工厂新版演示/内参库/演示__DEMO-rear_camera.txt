@@ -1,0 +1,26 @@
+type= pinhole
+imageWidth= 1920
+imageHeight= 1536
+fx= 1014.3397966367
+fy= 1014.3266030078
+cx= 960.2308926903
+cy= 768.3273700265
+k1= 0.2907887124
+k2= -0.0987129402
+p1= 0.0000370312
+p2= 0.0000150219
+k3= -0.0051093076
+k4= 0.6839158426
+k5= -0.0771368561
+k6= -0.0311319556
+
+PixelSize= 3.0000 um
+IdealLensFocalLength= 3.0400 mm
+RealLensFocalLength_x= 3.0430 [offset: 0.0030] mm (1.00646) pixel
+RealLensFocalLength_y= 3.0430 [offset: 0.0030] mm (0.99327) pixel
+
+RMS_MEAN= 0.0113
+RMS_Max= 0.0126
+RMS_Min= 0.0095
+COD_X= 0.2309
+COD_Y= 0.3274

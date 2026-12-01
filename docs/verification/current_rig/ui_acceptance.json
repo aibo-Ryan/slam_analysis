@@ -1,0 +1,285 @@
+{
+  "status": "passed",
+  "project": "/home/abo/analysis/projects/current_rig/project.yaml",
+  "qt_platform": "offscreen",
+  "actual_main_window": true,
+  "actual_run_button_clicked": true,
+  "subprocess_solver_mocked": false,
+  "main_window_bundle_signals": 2,
+  "runs": [
+    {
+      "attempt": 1,
+      "elapsed_s": 351.84233871800825,
+      "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f",
+      "config_sha256": "2db57d91243d1421a8694ff9f8370d749bbf414cf6b1bd42a890f88686a7e011",
+      "stages": {
+        "inputs": {
+          "status": "completed",
+          "elapsed_s": 0.00013003405183553696
+        },
+        "spatial": {
+          "status": "completed",
+          "elapsed_s": 77.60194343398325
+        },
+        "dynamic": {
+          "status": "completed",
+          "elapsed_s": 213.99979205499403
+        },
+        "imu": {
+          "status": "completed",
+          "elapsed_s": 50.466538477980066
+        },
+        "verify": {
+          "status": "completed",
+          "elapsed_s": 0.9736475070239976
+        },
+        "export": {
+          "status": "completed",
+          "elapsed_s": 0.0900153840193525
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "elapsed_s": 9.423657297040336,
+      "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f",
+      "config_sha256": "2db57d91243d1421a8694ff9f8370d749bbf414cf6b1bd42a890f88686a7e011",
+      "stages": {
+        "inputs": {
+          "status": "completed",
+          "elapsed_s": 0.00013003405183553696
+        },
+        "spatial": {
+          "status": "completed",
+          "elapsed_s": 77.60194343398325
+        },
+        "dynamic": {
+          "status": "completed",
+          "elapsed_s": 213.99979205499403
+        },
+        "imu": {
+          "status": "completed",
+          "elapsed_s": 50.466538477980066
+        },
+        "verify": {
+          "status": "completed",
+          "elapsed_s": 1.0275695910095237
+        },
+        "export": {
+          "status": "completed",
+          "elapsed_s": 0.09465782000916079
+        }
+      }
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "sensors": 7,
+    "directed_pairs": 49,
+    "maximum_algebraic_error": 5.193328406205566e-16,
+    "absolute_accuracy_verified": false,
+    "spatial_observation_checks": {
+      "status": "passed",
+      "source_packet_checksums_verified": true,
+      "measured_residuals_recomputed": true,
+      "optimizer_run_during_verification": false,
+      "target_residuals": {
+        "front_lidar__cam3": {
+          "rms_3d_mm": 10.706819483053753,
+          "circle_reprojection_rms_px": 3.844971376383161
+        },
+        "rear_lidar__cam1": {
+          "rms_3d_mm": 14.167887718812866,
+          "circle_reprojection_rms_px": 4.082894456632421
+        }
+      },
+      "surround_residuals": {
+        "training_transfer_validation": {
+          "back_right.bag": {
+            "frames": 36,
+            "bidirectional_transfer_rms_px": 0.22083877128932528,
+            "median_px": 0.17614255778816953,
+            "p95_px": 0.39274341283173275
+          },
+          "front_left.bag": {
+            "frames": 38,
+            "bidirectional_transfer_rms_px": 0.16519845162648233,
+            "median_px": 0.1361555917963705,
+            "p95_px": 0.2880085582358103
+          },
+          "letf_back.bag": {
+            "frames": 40,
+            "bidirectional_transfer_rms_px": 0.17550307548546668,
+            "median_px": 0.14728530374643994,
+            "p95_px": 0.3012696302658357
+          },
+          "right_front.bag": {
+            "frames": 35,
+            "bidirectional_transfer_rms_px": 0.16173735506780287,
+            "median_px": 0.1354356432424978,
+            "p95_px": 0.28072726504879614
+          }
+        },
+        "holdout_transfer_validation": {
+          "back_right.bag": {
+            "frames": 10,
+            "bidirectional_transfer_rms_px": 0.20583995908977898,
+            "median_px": 0.16273868015816212,
+            "p95_px": 0.35845609266786366
+          },
+          "front_left.bag": {
+            "frames": 10,
+            "bidirectional_transfer_rms_px": 0.28995138540374843,
+            "median_px": 0.1408976205872646,
+            "p95_px": 0.3258974159228091
+          },
+          "letf_back.bag": {
+            "frames": 8,
+            "bidirectional_transfer_rms_px": 0.18522886402356198,
+            "median_px": 0.14534285471198177,
+            "p95_px": 0.31784897210881496
+          },
+          "right_front.bag": {
+            "frames": 9,
+            "bidirectional_transfer_rms_px": 0.15974208318618588,
+            "median_px": 0.1354310197179679,
+            "p95_px": 0.2739752440202412
+          }
+        }
+      },
+      "raw_input_sha256_rechecked": false,
+      "scope": "Replays retained measured image/cloud observations and verifies source/result hashes. Does not claim independent absolute accuracy or rehash every original bag."
+    },
+    "dynamic_observation_checks": {
+      "status": "passed",
+      "scope": "Retained raw-derived evidence hashes, declared intrinsics, full clock counts and exact gyro/motion residual replay",
+      "source_sha256": "ed1411564885cd3919d76cb79bc70ef32676a05db558720dafcd0e944b052bd1",
+      "physical_hardware_sync_verified": false,
+      "absolute_accuracy_accepted": false,
+      "message_count": 11389,
+      "sensor_results": {
+        "cam0": {
+          "offset_s": 0.024392819116086255,
+          "recomputed_vector_rms_rad_s": 0.030680960795927328
+        },
+        "cam1": {
+          "offset_s": 0.022882869643258513,
+          "recomputed_vector_rms_rad_s": 0.02659288007067036
+        },
+        "cam2": {
+          "offset_s": 0.02407609304560648,
+          "recomputed_vector_rms_rad_s": 0.029098652744486444
+        },
+        "cam3": {
+          "offset_s": 0.0233393859176633,
+          "recomputed_vector_rms_rad_s": 0.01924416492034947
+        },
+        "front_lidar": {
+          "offset_s": 0.0029165836332789006,
+          "recomputed_vector_rms_rad_s": 0.05557813792566229
+        },
+        "rear_lidar": {
+          "offset_s": 0.01633622964647508,
+          "recomputed_vector_rms_rad_s": 0.04828678509224928
+        }
+      },
+      "additional_sessions": {}
+    },
+    "imu_observation_checks": {
+      "status": "passed",
+      "scope": "Saved raw-derived observations, gyro SO3 residuals, accelerometer rigid-body equations, source fingerprints and exported IMU transform",
+      "maximum_rotation_rms_difference_rad_s": 6.938893903907228e-18,
+      "rotation_sources": {
+        "cam0": {
+          "intervals": 351,
+          "vector_rms_rad_s": 0.030680916420418935,
+          "p95_rad_s": 0.06397173063113534
+        },
+        "cam1": {
+          "intervals": 359,
+          "vector_rms_rad_s": 0.026619596520035302,
+          "p95_rad_s": 0.04446957543262817
+        },
+        "cam2": {
+          "intervals": 350,
+          "vector_rms_rad_s": 0.029110517133762087,
+          "p95_rad_s": 0.05629256283836433
+        },
+        "cam3": {
+          "intervals": 348,
+          "vector_rms_rad_s": 0.0193450352617057,
+          "p95_rad_s": 0.03358012245386793
+        },
+        "front_lidar": {
+          "intervals": 391,
+          "vector_rms_rad_s": 0.05565684607218964,
+          "p95_rad_s": 0.10561669122061818
+        },
+        "rear_lidar": {
+          "intervals": 391,
+          "vector_rms_rad_s": 0.04833707390311346,
+          "p95_rad_s": 0.09035763963885485
+        }
+      },
+      "translation_sources": {
+        "front_lidar": {
+          "recomputed_vector_rms_m_s2": 0.15382741031310068
+        },
+        "rear_lidar": {
+          "recomputed_vector_rms_m_s2": 0.21212322750079796
+        }
+      },
+      "translation_dynamically_identified": false,
+      "source_systematic_disagreement_retained": true,
+      "independent_absolute_accuracy_accepted": false,
+      "additional_sessions": {}
+    },
+    "reference_comparison": {
+      "status": "passed",
+      "reference": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/config/calibration.json",
+      "sensors": {
+        "front_lidar": {
+          "rotation_difference_deg": 0.0,
+          "translation_difference_m": 1.7658014305351777e-08
+        },
+        "cam3": {
+          "rotation_difference_deg": 0.0,
+          "translation_difference_m": 1.7658014305351777e-08
+        },
+        "cam0": {
+          "rotation_difference_deg": 4.821744160928561e-07,
+          "translation_difference_m": 4.924427927553697e-09
+        },
+        "cam1": {
+          "rotation_difference_deg": 4.7154052953592665e-07,
+          "translation_difference_m": 2.4453408732985263e-09
+        },
+        "cam2": {
+          "rotation_difference_deg": 3.8152673232907517e-07,
+          "translation_difference_m": 8.2157862865278e-09
+        },
+        "rear_lidar": {
+          "rotation_difference_deg": 4.7154052950306596e-07,
+          "translation_difference_m": 4.6835500464222086e-09
+        },
+        "imu": {
+          "rotation_difference_deg": 0.000818700400951952,
+          "translation_difference_m": 4.569634115547672e-09
+        }
+      },
+      "maximum_rotation_difference_deg": 0.000818700400951952,
+      "maximum_translation_difference_m": 1.7658014305351777e-08,
+      "thresholds": {
+        "rotation_tolerance_deg": 0.05,
+        "translation_tolerance_m": 0.002
+      },
+      "scope": "Regression comparison only; reference output is never an input to the solvers and is not absolute ground truth"
+    },
+    "pipeline_sources": {
+      "spatial": "completed",
+      "dynamic": "completed",
+      "imu": "completed"
+    },
+    "independent_absolute_accuracy_accepted": false
+  }
+}

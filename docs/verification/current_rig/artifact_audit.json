@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "audited_at_utc": "2026-11-10T03:47:16.293364+00:00",
+  "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f",
+  "delivery": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f/delivery",
+  "scope": "Read-only artifact and source consistency; no solver rerun or absolute hardware accuracy acceptance",
+  "errors": [],
+  "stable_snapshot": {
+    "state_sha256_before": "e2815dd16187b0aedb062e68a8934c2824a7c65e15f7685d639ceb259c15eb94",
+    "state_sha256_after": "e2815dd16187b0aedb062e68a8934c2824a7c65e15f7685d639ceb259c15eb94",
+    "delivery_checksums_before": "9e9fb3a37ee48fa221339bdaafb25647fbb893af5d96801c3189e9df073c5522",
+    "delivery_checksums_after": "9e9fb3a37ee48fa221339bdaafb25647fbb893af5d96801c3189e9df073c5522"
+  },
+  "delivery_checksums": {
+    "listed_files": 187,
+    "actual_files": 187,
+    "hash_errors": [],
+    "uncovered_files": [],
+    "missing_files": []
+  },
+  "html_links": {
+    "html_pages": 4,
+    "local_links_checked": 32,
+    "external_links": [],
+    "broken_links": [],
+    "outside_delivery_links": [],
+    "tmp_links": [],
+    "portable_relative_targets": true
+  },
+  "configuration": {
+    "sensor_count": 7,
+    "directed_pairs": 49,
+    "sensor_ids": [
+      "cam0",
+      "cam1",
+      "cam2",
+      "cam3",
+      "front_lidar",
+      "imu",
+      "rear_lidar"
+    ],
+    "same_as_final_run": true,
+    "algebraic_tf_camera_info_checks": {
+      "status": "passed",
+      "sensors": 7,
+      "directed_pairs": 49,
+      "maximum_algebraic_error": 5.193328406205566e-16,
+      "absolute_accuracy_verified": false
+    }
+  },
+  "base": {
+    "mode": "lidar_x_midpoint",
+    "nominal_lidar_origins_base_m": {
+      "front_lidar": [
+        0.36098372025699266,
+        -0.005531483964102874,
+        -0.07840525010889507
+      ],
+      "rear_lidar": [
+        -0.3609837202569927,
+        0.018278082725036893,
+        0.027431644307639887
+      ]
+    },
+    "nominal_origin_metadata_max_error_m": 0.0,
+    "lidar_longitudinal_midpoint_x_m": -2.7755575615628914e-17,
+    "side_anchor_mean_m": [
+      0.05940417108310605,
+      -1.3877787807814457e-17,
+      0.0445
+    ],
+    "anchor_yz_error_m": 1.3877787807814457e-17,
+    "T_base_mechanical_reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.30720417108310605
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "imu": {
+    "sensor": "imu",
+    "translation_m": [
+      0.16320417108310606,
+      0.0,
+      0.0088
+    ],
+    "expected_mechanical_center_m": [
+      0.16320417108310606,
+      0.0,
+      0.0088
+    ],
+    "mechanical_error_m": 0.0,
+    "rotation_matrix_error": 0.0,
+    "translation_dynamically_identified": false,
+    "rotation_source": "joint raw gyro / independently observed camera and lidar motion; fixed current project spatial chain",
+    "translation_source": "confirmed mechanical measurement center transformed by T_base_mechanical_reference"
+  },
+  "method_provenance": {
+    "input_files": 18,
+    "method_source_files": 24,
+    "changed_method_files": [],
+    "input_size_errors": [],
+    "raw_input_hashes_recomputed_by_this_audit": false,
+    "raw_input_hashes_retained_in_manifest": true,
+    "raw_input_reused_from_another_result": false,
+    "dynamic_raw_frontend_recomputed": true,
+    "spatial_extraction": {
+      "surround": {
+        "pairs": 251,
+        "complete_boards": 383,
+        "synchronization": {
+          "right_front": {
+            "selected_pairs": 57,
+            "clock": "record",
+            "max_record_dt_s": 0.030722379684448242,
+            "median_header_delta_s": 0.9837665557861328
+          },
+          "letf_back": {
+            "selected_pairs": 65,
+            "clock": "record",
+            "max_record_dt_s": 0.03149223327636719,
+            "median_header_delta_s": -1.2636184692382812e-05
+          },
+          "back_right": {
+            "selected_pairs": 64,
+            "clock": "record",
+            "max_record_dt_s": 0.02933025360107422,
+            "median_header_delta_s": -0.0001304149627685547
+          },
+          "front_left": {
+            "selected_pairs": 65,
+            "clock": "record",
+            "max_record_dt_s": 0.03475832939147949,
+            "median_header_delta_s": 0.9839253425598145
+          }
+        }
+      },
+      "target_scenes": 27,
+      "target_failures": [],
+      "valid_ground_planes": 27
+    },
+    "spatial_method": "staged fixed-intrinsics camera bundle then lidar-camera target bundles; no joint global six-sensor fit",
+    "offset_definition": "t_imu_label(same motion event) = t_sensor_label + delta_sensor",
+    "reference_comparison": {
+      "status": "passed",
+      "reference": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/config/calibration.json",
+      "sensors": {
+        "front_lidar": {
+          "rotation_difference_deg": 0.0,
+          "translation_difference_m": 1.7658014305351777e-08
+        },
+        "cam3": {
+          "rotation_difference_deg": 0.0,
+          "translation_difference_m": 1.7658014305351777e-08
+        },
+        "cam0": {
+          "rotation_difference_deg": 4.821744160928561e-07,
+          "translation_difference_m": 4.924427927553697e-09
+        },
+        "cam1": {
+          "rotation_difference_deg": 4.7154052953592665e-07,
+          "translation_difference_m": 2.4453408732985263e-09
+        },
+        "cam2": {
+          "rotation_difference_deg": 3.8152673232907517e-07,
+          "translation_difference_m": 8.2157862865278e-09
+        },
+        "rear_lidar": {
+          "rotation_difference_deg": 4.7154052950306596e-07,
+          "translation_difference_m": 4.6835500464222086e-09
+        },
+        "imu": {
+          "rotation_difference_deg": 0.000818700400951952,
+          "translation_difference_m": 4.569634115547672e-09
+        }
+      },
+      "maximum_rotation_difference_deg": 0.000818700400951952,
+      "maximum_translation_difference_m": 1.7658014305351777e-08,
+      "thresholds": {
+        "rotation_tolerance_deg": 0.05,
+        "translation_tolerance_m": 0.002
+      },
+      "scope": "Regression comparison only; reference output is never an input to the solvers and is not absolute ground truth"
+    },
+    "stage_statuses": {
+      "inputs": "completed",
+      "spatial": "completed",
+      "dynamic": "completed",
+      "imu": "completed",
+      "verify": "completed",
+      "export": "completed"
+    }
+  },
+  "quality_limits": {
+    "engineering_candidate": true,
+    "independent_absolute_accuracy_accepted": false,
+    "physical_hardware_sync_verified": false,
+    "independent_second_recording_validation": false
+  },
+  "ui_acceptance_artifact": "/home/abo/analysis/docs/verification/current_rig/ui_acceptance.json",
+  "ui_acceptance_status": "passed"
+}

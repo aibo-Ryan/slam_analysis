@@ -1,0 +1,23 @@
+# q20 (0920) Vanjee WLR-723 -> RealSense D435i colour —— 原始流版本
+# 标定: FAST-Calib multi-scene (front/leftB/right 三块板), 2026-09-20
+#   joint 3D RMSE 6.5 mm, 圆心重投影 in-sample 1.46 px / held-out 1.80 px
+# 本外参对应 原始 /vanjee_points723 流 (Vanjee 圆顶朝前, 光学帧 x 右, y 下, z 前),
+#   即 extrinsic_vanjee_d435i.txt 的 T_cam_lidar。数据见
+#   slam_dataset_home/fusion_percept/0920-q20森林消防雷视融合标定/*.bag。
+# 若对面 FAST-Calib 改写的 calib_data/q20_0920/*.bag（FRD scene 帧）测试,
+#   用 vanjee_d435i_q20_0920.yaml（multi_calib_result.txt 的 Rcl/Pcl）。
+# D435i color 流为已矫正针孔 (D=0), 图 1280x720。
+name: q20_0920 vanjee -> d435i (raw stream)
+lidar_topic: /vanjee_points723
+image_topic: /camera/color/image_raw
+image_size: [1280, 720]
+camera_model: pinhole
+K: [909.5179443359, 0.0, 631.2482299805,
+    0.0, 909.19140625, 361.9853210449,
+    0.0, 0.0, 1.0]
+D: [0.0, 0.0, 0.0, 0.0]                   # rectified 流, 无畸变
+# T_cam_lidar (原始光学帧): p_cam = R * p_lidar + t
+R: [0.999891, 0.01471, 0.000822,
+    -0.014725, 0.999622, 0.023208,
+    -0.00048, -0.023217, 0.99973]
+t: [0.02312, 0.082347, 0.0049]            # x+23mm y(down)+82mm z+5mm

@@ -1,0 +1,60 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support propagateSizeHints()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support propagateSizeHints()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support propagateSizeHints()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support setParent!
+This plugin does not support setParent!
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support lower()
+This plugin does not support raise()
+{"attempt": 1, "elapsed_s": 0.1, "stages": []}
+{"attempt": 1, "elapsed_s": 8.5, "stages": [["输入检查", "完成"], ["空间标定", "运行中"], ["动态时间验证", "等待"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 38.5, "stages": [["输入检查", "完成"], ["空间标定", "运行中"], ["动态时间验证", "等待"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 68.5, "stages": [["输入检查", "完成"], ["空间标定", "运行中"], ["动态时间验证", "等待"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 85.9, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 115.9, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 146.0, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 176.0, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 206.0, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 236.1, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 266.1, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 296.1, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "运行中"], ["IMU外参", "等待"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 300.0, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "运行中"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 330.1, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "运行中"], ["一致性验证", "等待"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 350.5, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "完成"], ["一致性验证", "运行中"], ["交付导出", "等待"]]}
+{"attempt": 1, "elapsed_s": 351.7, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "完成"], ["一致性验证", "完成"], ["交付导出", "完成"]]}
+{"attempt": 2, "elapsed_s": 0.1, "stages": []}
+{"attempt": 2, "elapsed_s": 8.6, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "完成"], ["一致性验证", "运行中"], ["交付导出", "等待"]]}
+{"attempt": 2, "elapsed_s": 9.2, "stages": [["输入检查", "完成"], ["空间标定", "完成"], ["动态时间验证", "完成"], ["IMU外参", "完成"], ["一致性验证", "完成"], ["交付导出", "完成"]]}
+UI_ACCEPTANCE_PASSED /home/abo/analysis/docs/verification/current_rig/ui_acceptance.json
+tests/validate_workflow_ui.py:86: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all axes decorations.
+  panel.tabs.setCurrentIndex(2);QTest.qWait(100)
+QFileSystemWatcher::removePaths: list is empty
+QFileSystemWatcher::removePaths: list is empty

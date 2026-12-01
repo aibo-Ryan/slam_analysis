@@ -1,0 +1,20 @@
+test_actual_run_can_be_cancelled_without_publishing_success (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+/usr/lib/python3/dist-packages/Cryptodome/Util/_raw_api.py:41: DeprecationWarning: the imp module is deprecated in favour of importlib; see the module's documentation for alternative uses
+  import imp
+ok
+test_form_and_full_yaml_remain_one_project (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+ok
+test_incomplete_run_with_valid_config_is_not_a_successful_delivery (test_workflow_ui.WorkflowUiTests)
+A spatial artifact cannot substitute for pending verification/export. ... This plugin does not support propagateSizeHints()
+ok
+test_inventory_is_editable_and_new_project_has_no_old_rig (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+ok
+test_real_preflight_reads_tiny_rosbag_and_reports_bad_topic (test_workflow_ui.WorkflowUiTests) ... This plugin does not support propagateSizeHints()
+QFileSystemWatcher::removePaths: list is empty
+QFileSystemWatcher::removePaths: list is empty
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.403s
+
+OK

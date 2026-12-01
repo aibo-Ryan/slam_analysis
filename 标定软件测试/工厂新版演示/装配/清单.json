@@ -1,0 +1,23 @@
+{
+  "DEMO-001": {
+    "model": "DEMO-1106",
+    "cameras": {
+      "front_camera": [
+        "演示",
+        "DEMO-front_camera"
+      ],
+      "rear_camera": [
+        "演示",
+        "DEMO-rear_camera"
+      ],
+      "left_camera": [
+        "演示",
+        "DEMO-left_camera"
+      ],
+      "right_camera": [
+        "演示",
+        "DEMO-right_camera"
+      ]
+    }
+  }
+}

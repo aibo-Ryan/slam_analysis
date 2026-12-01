@@ -1,0 +1,115 @@
+schema_version: 1
+robot_id: CHANGE_ME
+created_at: new_project_will_set_time
+units: m
+transform_convention: p_target = T_target_source @ p_source; homogeneous column vectors;
+  meters
+base:
+  frame_id: wuba_base
+  definition: ''
+  reference_posture: ''
+  axes: x forward, y left, z up in reference posture
+sensors:
+  front_lidar:
+    kind: lidar
+    topic: /front_up/rslidar_points
+    frame_id: front_lidar
+    serial: ''
+    required: true
+  rear_lidar:
+    kind: lidar
+    topic: /back_down/rslidar_points
+    frame_id: rear_lidar
+    serial: ''
+    required: true
+  left:
+    kind: camera
+    topic: /s36/left/image/compressed
+    frame_id: s36_left_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  right:
+    kind: camera
+    topic: /s36/right/image/compressed
+    frame_id: s36_right_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  cam0:
+    kind: camera
+    topic: /cam0/image/compressed
+    frame_id: surround_cam0_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  cam1:
+    kind: camera
+    topic: /cam1/image/compressed
+    frame_id: surround_cam1_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  cam2:
+    kind: camera
+    topic: /cam2/image/compressed
+    frame_id: surround_cam2_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  cam3:
+    kind: camera
+    topic: /cam3/image/compressed
+    frame_id: surround_cam3_optical
+    serial: ''
+    required: true
+    camera_model: ''
+    K: null
+    D: null
+    image_size: null
+  imu:
+    kind: imu
+    topic: /imu/data
+    frame_id: imu_link
+    serial: ''
+    required: true
+edges: []
+datasets: []
+cloud:
+  topic: /robot/lidar
+  frame_id: wuba_base
+  coordinates: base
+  point_time_field: timestamp
+  point_time_semantics: absolute_seconds
+  time_order_verified: false
+imu_calibration:
+  method: pending
+  translation_source: pending
+  motion: walking_variable_height
+  height_prior: null
+  origin_approximation: ''
+  time_offsets: []
+validation:
+  status: pending
+  report: null
+  rotation_repeatability_deg: null
+  translation_repeatability_m: null
+thresholds:
+  rotation_deg: 0.5
+  translation_m: 0.01
+history: []

@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/Taeyoung96/GRIL-Calib",
+  "commit": "c09b01a05ec83bc0a361941acf897109aaecf0a6",
+  "binary_sha256": "c4c7de2a9c52ac53060eb3fca46330072c8234de53f7b56273c69cb890e5bfc0",
+  "changes": "catkin generated-message dependency; accept zero first-point relative time; optional AIRY single-floor selection; optional uniform resampling before fixed-rate filtering; timestamp association of ground/AHRS measurements after queue trimming; continuous AHRS dt; minimum motion duration. Official Ceres residual equations unchanged. Full patch archived.",
+  "command": [
+    "scripts/gril_calibration/run_official.py",
+    "--run",
+    "calibration_runs/20261023_gril_mechanical_v6",
+    "--modes",
+    "mechanical",
+    "--rate",
+    "1"
+  ],
+  "mechanical_translation_bound_m_per_axis": 0.01,
+  "bound_interpretation": "bounded: chosen +/-10mm engineering window, not a manufacturer tolerance; mechanical: +/-1micrometer numerical window approximates fixed nominal translation, NOT physical micrometer accuracy",
+  "recording_height_prior": "derived from measured ground and user mechanical offset; not independently measured absolute IMU height"
+}

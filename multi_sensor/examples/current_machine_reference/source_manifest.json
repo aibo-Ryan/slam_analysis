@@ -1,0 +1,13 @@
+{
+  "source": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/config/calibration.yaml",
+  "sha256": "ca10c4c2c3e5a1f84486ae8b81fac6adaf655540c342578e051a385d07544371",
+  "archived_on": "2026-10-27",
+  "use": "reference only; not a reusable extrinsic profile",
+  "reports": {
+    "lidar_camera_validation": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/calibration_runs/20261022_independent_validation/独立验证报告.html",
+    "mechanically_assisted_imu": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/calibration_runs/20261023_gril_mechanical_v6/GRIL标定报告.html",
+    "inapplicable_fixed_height_experiment": "/home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/multi_sensor_calibration/calibration_runs/20261026_gril_height565_free/自由平移标定报告.html"
+  },
+  "identified_reference": "identified_reference.yaml",
+  "identified_reference_sha256": "1707510540019cfc6a8fcccbe0085abe503f28fdce5a078244c5fc9578135cfc"
+}

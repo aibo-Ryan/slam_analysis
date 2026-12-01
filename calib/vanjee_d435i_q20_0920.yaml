@@ -1,0 +1,23 @@
+# q20 (0920) Vanjee WLR-723 -> RealSense D435i colour
+# 标定: FAST-Calib multi-scene (front/leftB/right 三块板), 2026-09-20
+#   joint 3D RMSE 6.5 mm, 圆心重投影 in-sample 1.46 px / held-out 1.80 px
+# 数据: calib_data/q20_0920/{front,leftB,right}.bag + .png
+# 注意: 本外参对应 FAST-Calib 的 FRD *scene* 帧 (x 前, y 右, z 下),
+#   即 prepare_q20_scenes.py 改写的 calib_data/q20_0920/*.bag 里的点云
+#   (multi_calib_result.txt 的 Rcl/Pcl)。若对原始 /vanjee_points723 流
+#   (光学帧 x 右, y 下, z 前) 使用, 用 extrinsic_vanjee_d435i.txt 的那个 R。
+#   D435i color 流为已矫正针孔 (D=0), 图 1280x720。
+name: q20_0920 vanjee -> d435i (FRD scene)
+lidar_topic: /vanjee_points723
+image_topic: /camera/color/image_raw
+image_size: [1280, 720]
+camera_model: pinhole
+K: [909.5179443359, 0.0, 631.2482299805,
+    0.0, 909.19140625, 361.9853210449,
+    0.0, 0.0, 1.0]
+D: [0.0, 0.0, 0.0, 0.0]                   # rectified 流, 无畸变
+# T_cam_lidar: p_cam = R * p_lidar + t   (R/P 取 multi_calib_result.txt 的 Rcl/Pcl)
+R: [0.000822, 0.999891, 0.014710,
+    0.023208, -0.014725, 0.999622,
+    0.999730, -0.000480, -0.023217]
+t: [0.02312, 0.082347, 0.0049]            # x+23mm y(down)+82mm z+5mm

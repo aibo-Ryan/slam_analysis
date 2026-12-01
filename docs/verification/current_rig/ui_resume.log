@@ -1,0 +1,42 @@
+/usr/bin/python3 ["-B", "-m", "multi_sensor.workflow", "run", "--project", "/home/abo/analysis/projects/current_rig/project.yaml", "--stage", "all"]检查采集数据：back_lidar_cam_front.bag
+检查采集数据：back_lidar_cam_front_closer.bag
+检查采集数据：back_lidar_cam_letf.bag
+检查采集数据：back_lidar_cam_right.bag
+检查采集数据：back_lidar_cam_stand.bag
+检查采集数据：back_right.bag
+检查采集数据：dynamic_data.bag
+检查采集数据：front_left.bag
+检查采集数据：front_lidar_cam_front.bag
+检查采集数据：front_lidar_cam_left.bag
+检查采集数据：front_lidar_cam_right.bag
+检查采集数据：front_lidar_cam_stand.bag
+检查采集数据：letf_back.bag
+检查采集数据：right_front.bag
+记录输入SHA256：back_lidar_cam_front.bag
+记录输入SHA256：back_lidar_cam_front_closer.bag
+记录输入SHA256：back_lidar_cam_letf.bag
+记录输入SHA256：back_lidar_cam_right.bag
+记录输入SHA256：back_lidar_cam_stand.bag
+记录输入SHA256：back_right.bag
+记录输入SHA256：dynamic_data.bag
+记录输入SHA256：front_left.bag
+记录输入SHA256：front_lidar_cam_front.bag
+记录输入SHA256：front_lidar_cam_left.bag
+记录输入SHA256：front_lidar_cam_right.bag
+记录输入SHA256：front_lidar_cam_stand.bag
+记录输入SHA256：letf_back.bag
+记录输入SHA256：right_front.bag
+记录输入SHA256：前向.txt
+记录输入SHA256：右向.txt
+记录输入SHA256：后向.txt
+记录输入SHA256：左向.txt
+{"event": "run", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f"}
+{"event": "stage", "stage": "inputs", "status": "cached", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f"}
+{"event": "stage", "stage": "spatial", "status": "cached", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f"}
+{"event": "stage", "stage": "dynamic", "status": "cached", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f"}
+{"event": "stage", "stage": "imu", "status": "cached", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f"}
+{"event": "stage", "stage": "verify", "status": "running"}
+{"event": "stage", "stage": "verify", "status": "completed", "elapsed_s": 1.0275695910095237}
+{"event": "stage", "stage": "export", "status": "running"}
+{"event": "stage", "stage": "export", "status": "completed", "elapsed_s": 0.09465782000916079}
+{"event": "finished", "status": "completed", "run_dir": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f", "report": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f/reports/index.html", "calibration": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f/config/calibration.yaml", "delivery": "/home/abo/analysis/projects/current_rig/runs/run_518015ce079ee49f/delivery"}

@@ -1,0 +1,74 @@
+schema_version: 2
+robot_id: new_rig
+output_dir: runs
+installation_continuity:
+  user_confirmed: false
+sensors: {}
+data:
+  surround: []
+  targets: []
+  dynamic: []
+boards:
+  checkerboard:
+    cols: 11
+    rows: 8
+    square_size_m: 0.04
+  target:
+    marker_size: 0.16
+    delta_width_qr_center: 0.55
+    delta_height_qr_center: 0.35
+    delta_width_circles: 0.5
+    delta_height_circles: 0.4
+    circle_radius: 0.12
+    marker_ids:
+    - 1
+    - 2
+    - 3
+    - 4
+    aruco_dictionary: DICT_6X6_250
+base:
+  frame_id: base_link
+  reference_sensor: ''
+  forward_axis:
+  - 1.0
+  - 0.0
+  - 0.0
+  ground:
+    bag: ''
+    lidar: ''
+    fraction: 0.5
+    roi:
+      min:
+      - 0.65
+      - -1.5
+      - -1.5
+      max:
+      - 4.0
+      - 1.5
+      - -0.05
+  origin:
+    mode: anchor_mean
+    anchor_sensors: []
+    anchor_mean_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    midpoint_lidars: []
+    explicit_translation_m:
+    - 0.0
+    - 0.0
+    - 0.0
+imu:
+  enabled: false
+  translation_mode: mechanical
+  measurement_center_reference_m: null
+  measurement_center_confirmed: false
+options:
+  spatial: {}
+  dynamic: {}
+  imu: {}
+verification:
+  reference_bundle: ''
+  rotation_tolerance_deg: 0.05
+  translation_tolerance_m: 0.002
+  require_reference_match: false

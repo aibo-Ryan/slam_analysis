@@ -1,0 +1,342 @@
+schema_version: 2
+robot_id: new_rig
+output_dir: runs
+installation_continuity:
+  user_confirmed: true
+sensors:
+  back_down_rslidar_points:
+    enabled: true
+    frame_id: back_down_rslidar_points_frame
+    input_coordinates: native
+    kind: lidar
+    native_origin_in_input_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    topic: /back_down/rslidar_points
+  cam0_image_compressed:
+    D:
+    - 8.4246686311
+    - 4.0035256992
+    - 6.21484e-05
+    - -1.12862e-05
+    - 0.1563523823
+    - 8.8183382979
+    - 7.2131511915
+    - 0.9937727879
+    K:
+    - - 1013.7780399746
+      - 0.0
+      - 957.5922310858
+    - - 0.0
+      - 1013.7928466453
+      - 768.4344370274
+    - - 0.0
+      - 0.0
+      - 1.0
+    camera_model: rational_polynomial
+    enabled: true
+    frame_id: cam0
+    image_size:
+    - 1920
+    - 1536
+    intrinsics_path: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/相机厂家内参/右向.txt
+    kind: camera
+    topic: /cam0/image/compressed
+  cam1_image_compressed:
+    D:
+    - 0.2907887124
+    - -0.0987129402
+    - 3.70312e-05
+    - 1.50219e-05
+    - -0.0051093076
+    - 0.6839158426
+    - -0.0771368561
+    - -0.0311319556
+    K:
+    - - 1014.3397966367
+      - 0.0
+      - 960.2308926903
+    - - 0.0
+      - 1014.3266030078
+      - 768.3273700265
+    - - 0.0
+      - 0.0
+      - 1.0
+    camera_model: rational_polynomial
+    enabled: true
+    frame_id: cam1
+    image_size:
+    - 1920
+    - 1536
+    intrinsics_path: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/相机厂家内参/后向.txt
+    kind: camera
+    topic: /cam1/image/compressed
+  cam2_image_compressed:
+    D:
+    - 6.5458615381
+    - 2.8149810209
+    - 2.9158e-06
+    - -1.1468e-06
+    - 0.0962666189
+    - 6.9430204454
+    - 5.2829742689
+    - 0.6562723645
+    K:
+    - - 1014.0546693492
+      - 0.0
+      - 959.638732726
+    - - 0.0
+      - 1014.0243070479
+      - 769.1901940822
+    - - 0.0
+      - 0.0
+      - 1.0
+    camera_model: rational_polynomial
+    enabled: true
+    frame_id: cam2
+    image_size:
+    - 1920
+    - 1536
+    intrinsics_path: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/相机厂家内参/左向.txt
+    kind: camera
+    topic: /cam2/image/compressed
+  cam3_image_compressed:
+    D:
+    - 0.440010846
+    - -0.0526006705
+    - 6.80405e-05
+    - 5.3869e-06
+    - -0.0044227993
+    - 0.8339196063
+    - 0.0254144831
+    - -0.0234695667
+    K:
+    - - 1017.1821383445
+      - 0.0
+      - 960.3723475966
+    - - 0.0
+      - 1017.1951575877
+      - 768.9637423991
+    - - 0.0
+      - 0.0
+      - 1.0
+    camera_model: rational_polynomial
+    enabled: true
+    frame_id: cam3
+    image_size:
+    - 1920
+    - 1536
+    intrinsics_path: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/相机厂家内参/前向.txt
+    kind: camera
+    topic: /cam3/image/compressed
+  front_up_rslidar_points:
+    enabled: true
+    frame_id: front_up_rslidar_points_frame
+    input_coordinates: native
+    kind: lidar
+    native_origin_in_input_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    topic: /front_up/rslidar_points
+  imu_data_upper:
+    enabled: true
+    frame_id: imu_link
+    kind: imu
+    topic: /imu/data_upper
+data:
+  surround:
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/right_front.bag
+    id: right_front
+    cameras:
+    - cam0_image_compressed
+    - cam3_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/letf_back.bag
+    id: letf_back
+    cameras:
+    - cam2_image_compressed
+    - cam1_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/front_left.bag
+    id: front_left
+    cameras:
+    - cam3_image_compressed
+    - cam2_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/back_right.bag
+    id: back_right
+    cameras:
+    - cam1_image_compressed
+    - cam0_image_compressed
+  targets:
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/front_lidar_right.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: front_lidar_right
+    roi:
+      max:
+      - 0.9457228802834127
+      - 0.058695888726830625
+      - 3.2695944087038873
+      min:
+      - -0.8542771197165874
+      - -1.4413041112731695
+      - 1.9695944087038875
+    lidar: front_up_rslidar_points
+    camera: cam3_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/front_lidar_left.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: front_lidar_left
+    roi:
+      max:
+      - 0.8748210693830207
+      - 0.0613782172888554
+      - 3.2432586835925212
+      min:
+      - -0.9251789306169793
+      - -1.4386217827111447
+      - 1.9432586835925214
+    lidar: front_up_rslidar_points
+    camera: cam3_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/front_lidar_front.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: front_lidar_front
+    roi:
+      max:
+      - 0.9191934785175823
+      - 0.061135417645705736
+      - 3.278805086356273
+      min:
+      - -0.8808065214824178
+      - -1.4388645823542943
+      - 1.9788050863562732
+    lidar: front_up_rslidar_points
+    camera: cam3_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/back_lidar_right.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: back_lidar_right
+    roi:
+      max:
+      - 3.419034713287768
+      - 0.7963579956013154
+      - 1.2941847655771552
+      min:
+      - 2.119034713287768
+      - -1.0036420043986847
+      - -0.20581523442284477
+    lidar: back_down_rslidar_points
+    camera: cam1_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/back_lidar_left.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: back_lidar_left
+    roi:
+      max:
+      - 3.571319921211476
+      - 0.8180014382212655
+      - 1.2907018723838255
+      min:
+      - 2.271319921211476
+      - -0.9819985617787346
+      - -0.2092981276161744
+    lidar: back_down_rslidar_points
+    camera: cam1_image_compressed
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/back_lidar_front.bag
+    fractions:
+    - 0.2
+    - 0.5
+    - 0.8
+    id: back_lidar_front
+    roi:
+      max:
+      - 3.44607892375075
+      - 0.8079189537143443
+      - 1.2932474608283488
+      min:
+      - 2.1460789237507503
+      - -0.9920810462856557
+      - -0.20675253917165126
+    lidar: back_down_rslidar_points
+    camera: cam1_image_compressed
+  dynamic:
+  - bag: /home/abo/slam_dataset_home/fusion_percept/融合感知平台项目/多传感器标定/11月6日新标定数据/dynamic_data.bag
+    id: dynamic_data
+boards:
+  checkerboard:
+    cols: 11
+    rows: 8
+    square_size_m: 0.04
+  target:
+    marker_size: 0.16
+    delta_width_qr_center: 0.55
+    delta_height_qr_center: 0.35
+    delta_width_circles: 0.5
+    delta_height_circles: 0.4
+    circle_radius: 0.12
+    marker_ids:
+    - 1
+    - 2
+    - 3
+    - 4
+    aruco_dictionary: DICT_6X6_250
+base:
+  align_to_imu: false
+  frame_id: base_link
+  reference_sensor: front_up_rslidar_points
+  forward_axis:
+  - 1.0
+  - 0.0
+  - 0.0
+  ground:
+    lidar: front_up_rslidar_points
+    auto: true
+  origin:
+    mode: lidar_x_midpoint
+    anchor_sensors:
+    - cam0_image_compressed
+    - cam2_image_compressed
+    anchor_mean_m:
+    - -0.2478
+    - 0
+    - 0.0445
+    midpoint_lidars:
+    - back_down_rslidar_points
+    - front_up_rslidar_points
+    explicit_translation_m:
+    - 0.0
+    - 0.0
+    - 0.0
+imu:
+  enabled: true
+  translation_mode: mechanical
+  measurement_center_reference_m:
+  - -0.144
+  - 0
+  - 0.0088
+  measurement_center_confirmed: true
+options:
+  spatial: {}
+  dynamic:
+    motion_sensors:
+    - cam0_image_compressed
+    - cam1_image_compressed
+    - cam2_image_compressed
+    - cam3_image_compressed
+  imu: {}
+verification:
+  reference_bundle: ''
+  rotation_tolerance_deg: 0.05
+  translation_tolerance_m: 0.002
+  require_reference_match: false

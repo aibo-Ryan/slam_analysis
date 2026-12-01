@@ -1,0 +1,33 @@
+--- src/lidar_detect.hpp.before
++++ src/lidar_detect.hpp
+@@ -180,11 +180,10 @@
+         // 4. 将边缘点对齐到 Z=0 平面
+         aligned_cloud_->reserve(edge_cloud_->size());
+         Eigen::Vector3d z_axis(0, 0, 1);
+-        Eigen::Vector3d axis = normal.cross(z_axis);
+-        double angle = acos(normal.dot(z_axis));
+-
+-        Eigen::AngleAxisd rotation(angle, axis);
+-        Eigen::Matrix3d R_align = rotation.toRotationMatrix();
++        // Use a proper rigid rotation, including parallel/antiparallel normals.
++        // AngleAxis requires a unit axis; normal.cross(z_axis) is not generally unit.
++        Eigen::Matrix3d R_align =
++            Eigen::Quaterniond::FromTwoVectors(normal, z_axis).toRotationMatrix();
+ 
+         float average_z = 0.0;
+         int cnt = 0;
+@@ -412,11 +411,9 @@
+         normal.normalize();
+         Eigen::Vector3d z_axis(0, 0, 1);
+ 
+-        Eigen::Vector3d axis = normal.cross(z_axis);
+-        double angle = acos(normal.dot(z_axis));
+-
+-        Eigen::AngleAxisd rotation(angle, axis);
+-        Eigen::Matrix3d R = rotation.toRotationMatrix();
++        // Preserve metric board dimensions when flattening the plane.
++        Eigen::Matrix3d R =
++            Eigen::Quaterniond::FromTwoVectors(normal, z_axis).toRotationMatrix();
+ 
+         // 应用旋转矩阵，将平面对齐到 Z=0 平面
+         float average_z = 0.0;

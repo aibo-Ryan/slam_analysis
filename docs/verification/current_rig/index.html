@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>联合标定工作台 · 实际验收</title><style>body{font:16px/1.7 sans-serif;background:#edf2f6;color:#193348;margin:0}main{max-width:1250px;margin:28px auto;padding:28px;background:white;border-radius:12px}h1{font-size:28px}h2{font-size:21px;margin-top:30px}img{width:100%;border:1px solid #ccd5df}a{color:#076a9c}table{border-collapse:collapse;width:100%}th,td{padding:10px;text-align:left;border:1px solid #d6dfe7}.ok{background:#e7f5ed;padding:15px}code{background:#edf2f6;padding:3px}</style><main><h1>联合标定工作台 · 实际验收</h1><p>2026-11-10 · 当前七路安装 · 原始数据求解 + 真实Qt交互</p><p class="ok">验收通过。真正的主窗口调用求解器读取原始bag；未模拟成功状态，也未将旧外参作为求解输入。桌面窗口已实测打开。</p>
+<p><a href="../../../projects/current_rig/runs/run_518015ce079ee49f/reports/index.html">打开本次完整标定报告</a> · <a href="ui_acceptance.json">GUI验收JSON</a> · <a href="artifact_audit.json">交付审计JSON</a> · <a href="unittest.log">53项测试日志</a> · <a href="ui_final_tests.log">界面显示更新后的5项交互复核</a></p>
+<table><tr><th>检查</th><th>实际结果</th></tr>
+<tr><td>首轮UI全流程</td><td>351.84 秒；14个bag，7个传感器，49项有向外参</td></tr>
+<tr><td>再次点击运行</td><td>9.42 秒；核验缓存、重播验证，配置SHA256保持不变</td></tr>
+<tr><td>空间结果回归</td><td>六路最大旋转差4.82e-7°，最大平移差1.77e-8 m</td></tr>
+<tr><td>IMU旋转回归</td><td>差0.00081870°；仍采用动态旋转 + 已确认机械测量中心平移</td></tr>
+<tr><td>动态时间回归</td><td>四相机时移相同；后雷达差0.324 ms，与ICP细小变化一致</td></tr>
+<tr><td>交付完整性</td><td>187个文件校验通过；4页HTML、32条本地链接有效，可整体拷出</td></tr>
+<tr><td>精度含义</td><td>复现原算法及观测误差，不代表独立绝对精度已验收</td></tr>
+</table>
+<h2>当前桌面的真实结果页</h2><a href="06_desktop_results.png"><img loading="lazy" src="06_desktop_results.png"></a>
+<h2>集中输入：传感器清单</h2><a href="01_inputs.png"><img loading="lazy" src="01_inputs.png"></a>
+<h2>集中输入：基座与地面</h2><a href="02_base_definition.png"><img loading="lazy" src="02_base_definition.png"></a>
+<h2>实际后台求解过程</h2><a href="03_running.png"><img loading="lazy" src="03_running.png"></a>
+<h2>完整流程完成状态</h2><a href="05_completed_stages.png"><img loading="lazy" src="05_completed_stages.png"></a>
+<p><a href="ui_process.log">首轮求解日志</a> · <a href="ui_resume.log">第二次运行日志</a> · <a href="live_window.json">真实桌面窗口记录</a></p></main></html>
